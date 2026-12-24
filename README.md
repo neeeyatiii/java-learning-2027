@@ -17,4 +17,12 @@ To become a Java Backend Developer.
 - Scanner class
 - Basic Java programs
 
+## Day 2 Progress
+- Conditional statements: if, else if, else
+- For loop
+- Even or odd number
+- Positive, negative or zero
+- Printing numbers from 1 to 10
+- Multiplication table
+
 This repository contains my learning practice and projects.
